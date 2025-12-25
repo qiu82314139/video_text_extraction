@@ -1,0 +1,60 @@
+# Netscape HTTP Cookie File
+# https://curl.haxx.se/rfc/cookie_spec.html
+# This is a generated file! Do not edit.
+
+.douyin.com	TRUE	/	FALSE	1771752779	bd_ticket_guard_client_web_domain	2
+.douyin.com	TRUE	/	TRUE	1770946531	passport_csrf_token	616088475dfa5e44abf914fc9176f199
+.douyin.com	TRUE	/	FALSE	1770946531	passport_csrf_token_default	616088475dfa5e44abf914fc9176f199
+.douyin.com	TRUE	/	TRUE	1770946567	passport_mfa_token	CjXXy%2B0X7G%2FPI0c20Gyc%2BzBlb2cKDVL94zpXWVJHZvUqIBECLgtBdTcJPnxkRLGgF6p0y%2FJj5RpKCjwAAAAAAAAAAAAAT9TuNnjvO%2Fhe3elFA4fT5IaR1GeoGq0bXsyAQ24818ft1idSeFiGCpwiRmo0%2BdtMok4Q1JuEDhj2sdFsIAIiAQNIE5TR
+.douyin.com	TRUE	/	FALSE	1797298567	d_ticket	c4fee859c901265f7eb7234481f2059b41ea1
+.douyin.com	TRUE	/	TRUE	1800322567	passport_assist_user	CjzllMC8pH626uSnm_4T7gMvSPQ4uM-XoaaRPf-qZe7SUY5lg74tGDpT2xCRSY96fPxaH9mChAU6Zf4NoicaSgo8AAAAAAAAAAAAAE_U5Dz7fKogCw7DS1cHx9JyXLDaLQ-lgvsu8CZDfms0VvSLQOG08ebm_kEr6r5MlWkqENSbhA4Yia_WVCABIgED2NVRFg%3D%3D
+.douyin.com	TRUE	/	FALSE	1776130567	n_mh	W-gS2nCnFUiSYmGlxw5mNPDMWVR8PdqLrtSSxLgtzl0
+.douyin.com	TRUE	/	FALSE	1768354567	passport_auth_status	cb0579411e2394a3e8c7bd54ea686676%2C
+.douyin.com	TRUE	/	TRUE	1768354567	passport_auth_status_ss	cb0579411e2394a3e8c7bd54ea686676%2C
+.douyin.com	TRUE	/	TRUE	1796866567	sid_guard	bae6ba9de5325132e66fc2c036f7fb45%7C1765762567%7C5184000%7CFri%2C+13-Feb-2026+01%3A36%3A07+GMT
+.douyin.com	TRUE	/	TRUE	1770946567	uid_tt	c89a5083153132f2317de435574d841a
+.douyin.com	TRUE	/	TRUE	1770946567	uid_tt_ss	c89a5083153132f2317de435574d841a
+.douyin.com	TRUE	/	TRUE	1770946567	sid_tt	bae6ba9de5325132e66fc2c036f7fb45
+.douyin.com	TRUE	/	TRUE	1770946567	sessionid	bae6ba9de5325132e66fc2c036f7fb45
+.douyin.com	TRUE	/	TRUE	1770946567	sessionid_ss	bae6ba9de5325132e66fc2c036f7fb45
+.douyin.com	TRUE	/	TRUE	1770946567	session_tlb_tag	sttt%7C10%7Cuua6neUyUTLmb8LANvf7Rf_________GfNB31rqnZFL57kv7hKt9bJudxDOcrEyC2GflZScoqtU%3D
+.douyin.com	TRUE	/	TRUE	1770946567	session_tlb_tag_bk	sttt%7C10%7Cuua6neUyUTLmb8LANvf7Rf_________GfNB31rqnZFL57kv7hKt9bJudxDOcrEyC2GflZScoqtU%3D
+.douyin.com	TRUE	/	TRUE	1770946567	is_staff_user	false
+.douyin.com	TRUE	/	TRUE	1770946567	sid_ucp_v1	1.0.0-KDY0YjFjYWFlN2VhZjg4NjJkZWY3MjExMWIzNDIwNTVmOGIwMGI3N2QKHwi7n5m08QIQh8z9yQYY2hYgDDCHpqDYBTgCQPEHSAQaAmxmIiBiYWU2YmE5ZGU1MzI1MTMyZTY2ZmMyYzAzNmY3ZmI0NQ
+.douyin.com	TRUE	/	TRUE	1770946567	ssid_ucp_v1	1.0.0-KDY0YjFjYWFlN2VhZjg4NjJkZWY3MjExMWIzNDIwNTVmOGIwMGI3N2QKHwi7n5m08QIQh8z9yQYY2hYgDDCHpqDYBTgCQPEHSAQaAmxmIiBiYWU2YmE5ZGU1MzI1MTMyZTY2ZmMyYzAzNmY3ZmI0NQ
+.douyin.com	TRUE	/	FALSE	1770946567	_bd_ticket_crypt_doamin	2
+.douyin.com	TRUE	/	FALSE	1771752200	_bd_ticket_crypt_cookie	18a8f1598235ca6e058bdefbbe41a2a9
+.douyin.com	TRUE	/	FALSE	1770946567	__security_server_data_status	1
+.douyin.com	TRUE	/	FALSE	1771752200	__security_mc_1_s_sdk_crypt_sdk	b8b2fdaa-48cc-8f2a
+.douyin.com	TRUE	/	FALSE	1771752200	__security_mc_1_s_sdk_cert_key	0070dd71-42c4-b652
+.douyin.com	TRUE	/	FALSE	1771752200	__security_mc_1_s_sdk_sign_data_key_web_protect	6dead8cc-4e5c-8386
+.douyin.com	TRUE	/	TRUE	0	cc_request_t	9baf87d4-8ce1-4ddc-9a66-757dbf90dc2f
+www.douyin.com	FALSE	/	FALSE	1766570150	__ac_nonce	0694bb19e0051700ce687
+www.douyin.com	FALSE	/	TRUE	1798104350	__ac_signature	_02B4Z6wo00f018kJYfQAAIDB-pyXt6a8wcPJKWVAAJsTE6mnFB4HJa87ZA7HHOOLNux82E4HgUfgdylBrcyHv4Be5IKJDTs1gsGwdJhgeucoiMGeDSfflwrfGxpRQzE07vV5iDkUNdXZ-Lf6f8
+.douyin.com	TRUE	/	TRUE	1801128767	enter_pc_once	1
+.douyin.com	TRUE	/	TRUE	1801128351	UIFID_TEMP	4a6f79d53a9eb34097631580ea9ea3ff3a17eaf36e45654c72ea19224fc019125711980309f44f2831edf63afe91add0771baf0b268c0203d3c1e0530c0bed9feec3faa0463a9eaa49c4da2fcad1a8e8
+.douyin.com	TRUE	/	FALSE	1801128770	hevc_supported	true
+www.douyin.com	FALSE	/	FALSE	1767173570	dy_swidth	1512
+www.douyin.com	FALSE	/	FALSE	1767173570	dy_sheight	982
+.douyin.com	TRUE	/	FALSE	1767173162	strategyABtestKey	%221766568362.494%22
+www.douyin.com	FALSE	/	TRUE	1801128362	fpk1	U2FsdGVkX1/RDJq8vnf6+Xm+E3pueC6kG8V1jUah3hncE+pkiKkoD+DpwT1ViR9wNpU5TYGK1T7yfDJppCSzbA==
+www.douyin.com	FALSE	/	TRUE	1801128362	fpk2	684fac3d8e595845640e507a9122bd55
+.douyin.com	TRUE	/	FALSE	1798104771	SelfTabRedDotControl	%5B%5D
+.douyin.com	TRUE	/	FALSE	1767173571	FOLLOW_NUMBER_YELLOW_POINT_INFO	%22MS4wLjABAAAAekwAlw1yMCn82X1wMnjElyYnGJeopbXQG6Se3xbrNtg%2F1766592000000%2F0%2F1766568368723%2F0%22
+.douyin.com	TRUE	/	FALSE	1767173574	is_dash_user	1
+.douyin.com	TRUE	/	FALSE	1767173170	volume_info	%7B%22isUserMute%22%3Afalse%2C%22isMute%22%3Afalse%2C%22volume%22%3A0.835%7D
+.douyin.com	TRUE	/	FALSE	0	biz_trace_id	d24aa78f
+www.douyin.com	FALSE	/	TRUE	1801128370	UIFID	4a6f79d53a9eb34097631580ea9ea3ff3a17eaf36e45654c72ea19224fc019125711980309f44f2831edf63afe91add0946859a6e3424aafe9e56476bcf913c5479a0f31fc4d2ff11862286b6e00e02ea5e366c200e2ee6a89f546ed19010c5a17d44915b22ad03bb3f1ee32623a0bbdc739e148f7af78ee86b451b1479682b05508145d77d28760cabd84154accbc7a9a972663604d94b109d43901488756af
+www.douyin.com	FALSE	/	FALSE	1771752375	s_v_web_id	verify_mjjt7678_t3UnGlOS_vbNS_4Od3_9KKD_aqXLWoFQqGYN
+.douyin.com	TRUE	/	FALSE	1767173176	publish_badge_show_info	%220%2C0%2C0%2C1766568375738%22
+.douyin.com	TRUE	/	TRUE	1797672767	ttwid	1%7Cs_pwkDdN9bdqwui8L0SyVrAbghX49qzGBwwte-tdR4o%7C1766568662%7C58a3c6cb88c1b01cc5c5bb5f68175230aafcebc77995f85397f7cecd38a8b44a
+www.douyin.com	FALSE	/	FALSE	0		douyin.com
+www.douyin.com	FALSE	/	FALSE	0	xg_device_score	7.850851634449659
+www.douyin.com	FALSE	/	FALSE	0	device_web_cpu_core	8
+www.douyin.com	FALSE	/	FALSE	0	device_web_memory_size	8
+.douyin.com	TRUE	/	FALSE	1767173570	IsDouyinActive	true
+.douyin.com	TRUE	/	FALSE	1767173570	stream_recommend_feed_params	%22%7B%5C%22cookie_enabled%5C%22%3Atrue%2C%5C%22screen_width%5C%22%3A1512%2C%5C%22screen_height%5C%22%3A982%2C%5C%22browser_online%5C%22%3Atrue%2C%5C%22cpu_core_num%5C%22%3A8%2C%5C%22device_memory%5C%22%3A8%2C%5C%22downlink%5C%22%3A1.55%2C%5C%22effective_type%5C%22%3A%5C%223g%5C%22%2C%5C%22round_trip_time%5C%22%3A650%7D%22
+.douyin.com	TRUE	/	FALSE	1771752779	bd_ticket_guard_client_data	eyJiZC10aWNrZXQtZ3VhcmQtdmVyc2lvbiI6MiwiYmQtdGlja2V0LWd1YXJkLWl0ZXJhdGlvbi12ZXJzaW9uIjoxLCJiZC10aWNrZXQtZ3VhcmQtcmVlLXB1YmxpYy1rZXkiOiJCTndFeWtOajcvSFRFWHJDSm5IZWtLMVFNLzh3bDROSE9CUko0eldZeHQ1UFNoY09MVDUyZVVKd3hjdlVTTlRaMVRtUmtnTmR5YUV3NFdVUVR4WHpDVUk9IiwiYmQtdGlja2V0LWd1YXJkLXdlYi12ZXJzaW9uIjoyfQ%3D%3D
+.douyin.com	TRUE	/	FALSE	1767173580	home_can_add_dy_2_desktop	%221%22
+.douyin.com	TRUE	/	FALSE	1771752780	bd_ticket_guard_client_data_v2	eyJyZWVfcHVibGljX2tleSI6IkJOd0V5a05qNy9IVEVYckNKbkhla0sxUU0vOHdsNE5IT0JSSjR6V1l4dDVQU2hjT0xUNTJlVUp3eGN2VVNOVFoxVG1Sa2dOZHlhRXc0V1VRVHhYekNVST0iLCJ0c19zaWduIjoidHMuMi4zYmEyYmYwZTBiMmU0MWNlYTMwMWFhMGQ5YTNkM2RhYTIxM2Y4Mzc1NzVjYWEyZDdiYTE0NDQ2ZTVjNzRlZjFjYzRmYmU4N2QyMzE5Y2YwNTMxODYyNGNlZGExNDkxMWNhNDA2ZGVkYmViZWRkYjJlMzBmY2U4ZDRmYTAyNTc1ZCIsInJlcV9jb250ZW50Ijoic2VjX3RzIiwicmVxX3NpZ24iOiJBRzR4SHgzaDZ2N1FzcHE2L3FEaEJxTUh1WlpQV2dONlEzS1c1N2RLUXlrPSIsInNlY190cyI6IiNrTHgvMDhJek96bXpzVENJNnJCdXFaUElRTzRXQXJDMTkzNFBjRExSU2t0RmVoMFM3Vmt6ZjdUNlNlT2UifQ%3D%3D
+.douyin.com	TRUE	/	FALSE	1798104784	odin_tt	56728a80aaa77b038160dad3a77d4063da62ca8a4cc11362c5e4e83d57decfcafd734f51ff970361f80ef2d3a2baa4f6d40336f5f2e8854ddaddb8fac018a39e
