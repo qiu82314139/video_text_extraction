@@ -22,6 +22,7 @@ DEEPSEEK_URL = "https://api.deepseek.com/chat/completions"
 
 NBA_KEYWORDS = [
     "NBA latest news analysis",
+    "2026 NBA Mock Draft Breakdown",
     "NBA game breakdown",
     "NBA tactical analysis",
     "NBA advanced stats explained",
